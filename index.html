@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tapas J｜店家故事 Our Story · ResoMap</title>
+<meta name="description" content="Tapas J 西班牙私宅餐廳的故事、招牌菜與點菜秘辛，中英語音導覽。Powered by ResoMap.">
+<meta name="theme-color" content="#201713">
+<meta property="og:title" content="Tapas J｜聽主廚說故事">
+<meta property="og:image" content="img/cover.jpg">
+<link rel="icon" href="img/resomap-icon.png">
+<style>
+:root{
+  --ink:#201713; --ink2:#5b4f48; --muted:#8c7f76; --cream:#faf5ef; --card:#fff;
+  --orange:#e66817; --orange-soft:#fff3e6; --line:#eadcd2;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:"Noto Sans TC","Microsoft JhengHei","PingFang TC",system-ui,sans-serif;background:#efe6dc;color:var(--ink);line-height:1.75}
+img{display:block;max-width:100%}
+.wrap{max-width:560px;margin:0 auto;background:var(--cream);min-height:100vh}
+
+.bar{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;padding:10px 16px;background:rgba(32,23,19,.94);backdrop-filter:blur(6px);color:#fff}
+.bar .brand{display:flex;align-items:center;gap:8px;font-size:12px;color:#e8c7ae;text-decoration:none}
+.bar .brand img{height:22px}
+.lang{display:flex;border:1px solid rgba(255,255,255,.35);border-radius:999px;overflow:hidden}
+.lang button{all:unset;cursor:pointer;font-size:13px;padding:4px 12px;color:#fff}
+.lang button[aria-pressed="true"]{background:var(--orange)}
+
+.hero{position:relative;color:#fff}
+.hero img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(32,23,19,0) 30%,rgba(32,23,19,.9) 100%)}
+.hero .txt{position:absolute;left:20px;right:20px;bottom:22px;z-index:1}
+.demo{display:inline-block;font-size:11px;letter-spacing:.08em;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.45);border-radius:4px;padding:1px 7px;margin-bottom:8px}
+.hero h1{font-size:38px;line-height:1.1}
+.hero p{font-size:14px;color:#f0d9c6;margin-top:6px}
+
+.player{margin:-14px 16px 0;position:relative;z-index:2;background:var(--card);border-radius:16px;box-shadow:0 8px 28px rgba(32,23,19,.14);padding:16px;display:flex;gap:14px;align-items:center}
+.play{flex:none;width:58px;height:58px;border-radius:50%;border:none;background:var(--orange);color:#fff;cursor:pointer;display:grid;place-items:center;box-shadow:0 4px 12px rgba(230,104,23,.35)}
+.play svg{width:26px;height:26px}
+.pinfo{flex:1;min-width:0}
+.pinfo b{display:block;font-size:16px}
+.pinfo small{color:var(--muted);font-size:12px}
+.prog{height:5px;background:var(--line);border-radius:3px;margin-top:8px;overflow:hidden;cursor:pointer}
+.prog i{display:block;height:100%;width:0;background:var(--orange)}
+.time{font-size:11px;color:var(--muted);margin-top:4px;display:flex;justify-content:space-between}
+
+nav.toc{display:flex;gap:8px;overflow-x:auto;padding:18px 16px 4px;scrollbar-width:none}
+nav.toc::-webkit-scrollbar{display:none}
+nav.toc a{flex:none;font-size:13px;color:var(--ink2);background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 12px;text-decoration:none;white-space:nowrap}
+
+section{padding:26px 20px 0;scroll-margin-top:56px}
+.k{font-size:12px;color:var(--orange);font-weight:700;letter-spacing:.06em}
+h2{font-size:21px;margin:2px 0 10px}
+section p{color:var(--ink2);font-size:15.5px;margin-bottom:10px}
+section ul{padding-left:1.1em;color:var(--ink2);font-size:15px}
+section li{margin-bottom:6px}
+
+.dish{background:var(--card);border-radius:14px;overflow:hidden;margin-bottom:14px;box-shadow:0 2px 10px rgba(32,23,19,.06)}
+.dish img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.dish .d{padding:12px 16px 14px}
+.dish .d b{font-size:17px}
+.tag{display:inline-block;font-size:11px;color:var(--orange);background:var(--orange-soft);border-radius:4px;padding:0 6px;margin-left:6px;vertical-align:2px}
+.dish .d p{font-size:14px;margin:4px 0 0}
+.more{background:var(--card);border-radius:14px;padding:12px 16px;font-size:14px;color:var(--ink2)}
+
+.info{background:var(--card);border-radius:14px;padding:8px 16px;font-size:14px;color:var(--ink2)}
+.info div{display:flex;gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}
+.info div:last-child{border:none}
+.info .h{flex:none;width:58px;color:var(--muted)}
+.info a{color:var(--orange)}
+.note{font-size:12px !important;color:var(--muted) !important;margin-top:14px}
+footer{margin-top:32px;background:var(--ink);color:#a89287;padding:24px 20px 36px;text-align:center;font-size:12px}
+footer img{height:32px;margin:0 auto 8px}
+footer a{color:#e8c7ae}
+[data-l="en"]{display:none}
+body.en [data-l="zh"]{display:none}
+body.en [data-l="en"]{display:revert}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <a class="brand" href="https://resomap.app/" target="_blank" rel="noopener"><img src="img/resomap-logo.png" alt="ResoMap"><span data-l="zh">店家語音故事</span><span data-l="en">Audio Stories</span></a>
+    <div class="lang" role="group" aria-label="Language">
+      <button id="bzh" aria-pressed="true">中文</button>
+      <button id="ben" aria-pressed="false">EN</button>
+    </div>
+  </div>
+
+  <div class="hero">
+    <img src="img/cover.jpg" alt="Tapas J">
+    <div class="txt">
+      <span class="demo" data-l="zh">示範頁 DEMO</span><span class="demo" data-l="en">DEMO PAGE</span>
+      <h1>Tapas J</h1>
+      <p data-l="zh">新店青潭．西班牙私宅餐廳．2012 年開業</p>
+      <p data-l="en">A Spanish private kitchen in Xindian, since 2012</p>
+    </div>
+  </div>
+
+  <div class="player">
+    <button class="play" id="play" aria-label="Play">
+      <svg id="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+    </button>
+    <div class="pinfo">
+      <b data-l="zh">聽主廚 Jackie 的故事</b><b data-l="en">Hear Chef Jackie's story</b>
+      <small data-l="zh">國語語音導覽</small><small data-l="en">English audio guide</small>
+      <div class="prog" id="prog"><i id="bar"></i></div>
+      <div class="time"><span id="cur">0:00</span><span id="dur">--:--</span></div>
+    </div>
+  </div>
+  <audio id="a-zh" src="audio/story_zh.mp3" preload="metadata"></audio>
+  <audio id="a-en" src="audio/story_en.mp3" preload="metadata"></audio>
+
+  <nav class="toc">
+    <a href="#s1"><span data-l="zh">開店緣由</span><span data-l="en">Origins</span></a>
+    <a href="#s2"><span data-l="zh">籌設艱辛</span><span data-l="en">The hard part</span></a>
+    <a href="#s3"><span data-l="zh">裝潢巧思</span><span data-l="en">The space</span></a>
+    <a href="#s4"><span data-l="zh">食材特色</span><span data-l="en">Ingredients</span></a>
+    <a href="#s5"><span data-l="zh">推薦菜色</span><span data-l="en">Must-try</span></a>
+    <a href="#s6"><span data-l="zh">點菜秘辛</span><span data-l="en">Insider tips</span></a>
+    <a href="#s7"><span data-l="zh">取景推薦</span><span data-l="en">Photo spots</span></a>
+  </nav>
+
+  <section id="s1">
+    <div class="k">01</div>
+    <h2><span data-l="zh">開店緣由</span><span data-l="en">How Tapas J began</span></h2>
+    <div data-l="zh">
+      <p>主廚 Jackie 做菜超過三十年，待過多家飯店和西班牙餐廳。他早年專攻義法料理，2008 年偶然愛上西班牙菜：比起法國菜繁複的工序，西班牙料理更能吃出食材原味，也更隨性奔放。</p>
+      <p>2012 年，他和太太開了 Tapas J。店名的「J」就是 Jackie，意思是「Jackie 做的西班牙小點」。夫妻倆希望客人來這裡，就像到朋友家作客一樣輕鬆。</p>
+    </div>
+    <div data-l="en">
+      <p>Chef Jackie has cooked for more than thirty years, in hotels and Spanish restaurants. He trained in Italian and French cuisine, then in 2008 fell for Spanish food: simpler than French technique, closer to the ingredients, and full of easygoing spirit.</p>
+      <p>In 2012 he and his wife opened Tapas J. The "J" is Jackie, as in "tapas by Jackie." They wanted guests to feel like they were dropping by a friend's home.</p>
+    </div>
+  </section>
+
+  <section id="s2">
+    <div class="k">02</div>
+    <h2><span data-l="zh">籌設艱辛</span><span data-l="en">The hard part</span></h2>
+    <div data-l="zh">
+      <p>店開在新店往烏來的山腳入口，不在市區美食一級戰區，外觀又低調、停車不好找，開業初期完全靠老饕和網路口碑慢慢打開知名度。</p>
+      <p>店裡沒有大團隊，從備料、烹調到桌邊服務，幾乎都由 Jackie 和老闆娘兩人包辦；烤乳豬、生米燉飯又是費工的功夫菜，所以堅持採預約制。</p>
+    </div>
+    <div data-l="en">
+      <p>The restaurant sits where the road turns toward Wulai, far from the city's dining hot spots, with a quiet front and little parking. In the early years it grew purely by word of mouth.</p>
+      <p>There is no big team: Jackie and his wife handle prep, cooking and table service themselves. Dishes like roast suckling pig and raw-rice paella take time, so it is reservation only.</p>
+    </div>
+  </section>
+
+  <section id="s3">
+    <div class="k">03</div>
+    <h2><span data-l="zh">裝潢巧思</span><span data-l="en">The space</span></h2>
+    <div data-l="zh">
+      <p>門口一扇厚實、充滿異國風情的大門，從外面推不開，要由店家親自開門迎接，像被邀請進私宅一樣有儀式感。</p>
+      <p>店內是溫潤的木桌椅、復古吊燈和西班牙文化擺飾，光線柔和、氣氛悠閒，適合三五好友或家人慢慢小酌聊天。</p>
+    </div>
+    <div data-l="en">
+      <p>A heavy, old-world door greets you. It does not open from outside; your hosts come to let you in, like being invited into a private home.</p>
+      <p>Inside: warm wooden tables, vintage pendant lamps and Spanish décor, soft light and an unhurried mood made for long dinners with friends and family.</p>
+    </div>
+  </section>
+
+  <section id="s4">
+    <div class="k">04</div>
+    <h2><span data-l="zh">食材特色</span><span data-l="en">Ingredients</span></h2>
+    <div data-l="zh">
+      <p>大量使用西班牙進口食材：Serrano 風乾火腿、特級初榨橄欖油、番紅花、西班牙辣腸和鯷魚。燉飯堅持用生米熬煮，保留道地的微硬米心。</p>
+      <p>配火腿和蒜蝦的 Coca 麵包是店裡自己做的；火腿盤鋪滿新鮮芝麻葉，海鮮燉飯放上大尾明蝦，有些品項甚至是整隻波士頓龍蝦。</p>
+    </div>
+    <div data-l="en">
+      <p>Imported Spanish staples: Serrano ham, extra virgin olive oil, saffron, chorizo and anchovies. Paella is cooked from raw rice for a proper bite at the center.</p>
+      <p>The coca bread served with ham and garlic prawns is baked in house; ham platters come piled with fresh arugula, and the paella with big prawns, or even a whole Boston lobster on some versions.</p>
+    </div>
+  </section>
+
+  <section id="s5">
+    <div class="k">05</div>
+    <h2><span data-l="zh">推薦菜色</span><span data-l="en">Must-try dishes</span></h2>
+    <div class="dish">
+      <img src="img/pig.jpg" alt="Segovian roast suckling pig" loading="lazy">
+      <div class="d">
+        <b data-l="zh">塞歌維亞烤乳豬</b><b data-l="en">Segovian Roast Suckling Pig</b><span class="tag" data-l="zh">需提前預訂</span><span class="tag" data-l="en">Pre-order</span>
+        <p data-l="zh">鎮店功夫菜。外皮烤到金黃酥脆，照西班牙傳統用瓷盤直接切開，肉質依然鮮嫩多汁。</p>
+        <p data-l="en">The house showpiece: golden, crackling skin, carved the Spanish way with the edge of a plate, still juicy inside.</p>
+      </div>
+    </div>
+    <div class="dish">
+      <img src="img/paella.jpg" alt="Saffron seafood paella" loading="lazy">
+      <div class="d">
+        <b data-l="zh">西班牙番紅花海鮮燉飯</b><b data-l="en">Saffron Seafood Paella</b>
+        <p data-l="zh">生米吸飽高湯和番紅花香氣慢煮，保有道地米心顆粒感，鋪滿大尾明蝦和海鮮。</p>
+        <p data-l="en">Raw rice slowly soaks up stock and saffron, keeping its bite, topped with big prawns and seafood.</p>
+      </div>
+    </div>
+    <div class="dish">
+      <img src="img/bonsai.jpg" alt="Rock Bonsai" loading="lazy">
+      <div class="d">
+        <b data-l="zh">岩石盆栽（墨魚炸雞）</b><b data-l="en">"Rock Bonsai" (Squid-Ink Fried Chicken)</b><span class="tag" data-l="zh">必拍</span><span class="tag" data-l="en">Photo-worthy</span>
+        <p data-l="zh">看起來像一盆黑色岩石，其實是墨魚汁麵衣酥炸雞腿肉，外酥不膩，沾大蒜美乃滋超涮嘴。</p>
+        <p data-l="en">It looks like a pot of black rocks, but it is chicken thigh fried in a squid-ink batter. Crisp, not greasy, and addictive with garlic mayo.</p>
+      </div>
+    </div>
+    <div class="more">
+      <p data-l="zh" style="margin:0"><b>也很受歡迎：</b>手切 Serrano 火腿盤配自製 Coca 麵包、橄欖油大蒜蝦（記得用麵包沾盤底的蒜香油）、酥炸中卷圈、馬鈴薯烘蛋、Sangria 水果紅酒。</p>
+      <p data-l="en" style="margin:0"><b>Also loved:</b> hand-sliced Serrano ham with house coca bread, garlic prawns in olive oil (mop up the oil with bread), fried squid rings, Spanish potato omelette, and sangria.</p>
+    </div>
+  </section>
+
+  <section id="s6">
+    <div class="k">06</div>
+    <h2><span data-l="zh">點菜秘辛</span><span data-l="en">Insider tips</span></h2>
+    <ul data-l="zh">
+      <li>一定要先訂位（Inline 或電話），不要臨時直接過來。</li>
+      <li>想吃塞歌維亞烤乳豬，訂位時就要先預訂。</li>
+      <li>四人以上聚餐，可以選家庭套餐再加點招牌，或依預算請主廚規劃配菜。</li>
+      <li>燉飯走正統西班牙風，米心偏硬；長輩或小孩喜歡軟一點，點餐時先告訴主廚。</li>
+    </ul>
+    <ul data-l="en">
+      <li>Always book ahead (Inline or phone). Walk-ins usually miss out.</li>
+      <li>Want the roast suckling pig? Pre-order it when you book.</li>
+      <li>Groups of four or more can take the family set and add signatures, or ask the chef to plan a menu for your budget.</li>
+      <li>Paella is served al dente, Spanish style. Prefer it softer? Tell the chef when ordering.</li>
+    </ul>
+  </section>
+
+  <section id="s7">
+    <div class="k">07</div>
+    <h2><span data-l="zh">店內取景推薦</span><span data-l="en">Photo spots</span></h2>
+    <ul data-l="zh">
+      <li>門口那扇厚實的復古大門，很有歐洲小酒館的私宅秘境感。</li>
+      <li>復古吊燈和西班牙擺飾牆，配上木桌和黃光，最有餐酒館氛圍。</li>
+      <li>遇到主廚桌邊現切 Serrano 火腿，別錯過。</li>
+      <li>上桌瞬間的岩石盆栽、滿滿大蝦的海鮮燉飯、金黃烤乳豬。</li>
+    </ul>
+    <ul data-l="en">
+      <li>The heavy vintage front door, like a hidden European tavern.</li>
+      <li>The vintage lamps and Spanish décor wall under warm light.</li>
+      <li>Chef slicing Serrano ham at your table, if you are lucky.</li>
+      <li>The Rock Bonsai, the prawn-loaded paella and the golden roast pig, right as they land.</li>
+    </ul>
+  </section>
+
+  <section id="visit">
+    <div class="k">INFO</div>
+    <h2><span data-l="zh">店家資訊</span><span data-l="en">Visit</span></h2>
+    <div class="info">
+      <div><span class="h"><span data-l="zh">地址</span><span data-l="en">Address</span></span><span><span data-l="zh">新北市新店區青潭里新烏路一段 5 號（北宜路往烏來方向轉角）</span><span data-l="en">No. 5, Sec. 1, Xinwu Rd., Xindian Dist., New Taipei City (corner of Beiyi Rd., toward Wulai)</span><br><a href="https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%96%B0%E5%BA%97%E5%8D%80%E6%96%B0%E7%83%8F%E8%B7%AF%E4%B8%80%E6%AE%B55%E8%99%9F" target="_blank" rel="noopener"><span data-l="zh">開啟 Google 地圖</span><span data-l="en">Open in Google Maps</span></a></span></div>
+      <div><span class="h"><span data-l="zh">營業</span><span data-l="en">Hours</span></span><span><span data-l="zh">週三至週日 12:00–14:30、18:00–21:00；週一、週二公休</span><span data-l="en">Wed–Sun 12:00–14:30, 18:00–21:00; closed Mon &amp; Tue</span></span></div>
+      <div><span class="h"><span data-l="zh">訂位</span><span data-l="en">Booking</span></span><span><span data-l="zh">預約制，Inline 線上訂位或電話</span><span data-l="en">Reservation only, via Inline or phone</span></span></div>
+      <div><span class="h"><span data-l="zh">交通</span><span data-l="en">Getting here</span></span><span><span data-l="zh">捷運新店站約 1.2 公里，轉公車或計程車約 5 分鐘；附近車位難找，開車請提早出發</span><span data-l="en">1.2 km from MRT Xindian Station, about 5 minutes by bus or taxi. Parking is limited.</span></span></div>
+    </div>
+    <p class="note" data-l="zh">這是 ResoMap 製作的示範頁，內容整理自公開報導與食記，營業時間、菜色與價格請以店家公告為準；照片為示意圖。</p>
+    <p class="note" data-l="en">This is a ResoMap demo page compiled from published reviews. Please check with the restaurant for current hours and menu; photos are illustrations.</p>
+  </section>
+
+  <footer>
+    <img src="img/resomap-logo.png" alt="ResoMap">
+    <div data-l="zh">聽見風景的聲音，看見台灣的深度。</div>
+    <div data-l="en">Hear the sound of places. See Taiwan in depth.</div>
+    <div style="margin-top:8px"><a href="https://resomap.app/" target="_blank" rel="noopener">resomap.app</a></div>
+  </footer>
+</div>
+<script>
+(function(){
+  var lang = 'zh';
+  try { var q = new URLSearchParams(location.search).get('lang'); if (q === 'en') lang = 'en'; else if (!q && !/^zh/i.test(navigator.language||'')) lang = 'en'; } catch(e){}
+  var A = {zh:document.getElementById('a-zh'), en:document.getElementById('a-en')};
+  var ico = document.getElementById('ico'), bar = document.getElementById('bar');
+  var cur = document.getElementById('cur'), dur = document.getElementById('dur');
+  var PLAY = '<path d="M8 5v14l11-7z"/>', PAUSE = '<path d="M7 5h4v14H7zM13 5h4v14h-4z"/>';
+  function fmt(s){ if(!isFinite(s)) return '--:--'; s=Math.round(s); return Math.floor(s/60)+':'+('0'+s%60).slice(-2); }
+  function a(){ return A[lang]; }
+  function sync(){ var x=a(); cur.textContent=fmt(x.currentTime); dur.textContent=fmt(x.duration); bar.style.width=(x.duration? x.currentTime/x.duration*100:0)+'%'; ico.innerHTML = x.paused?PLAY:PAUSE; }
+  ['zh','en'].forEach(function(k){ ['timeupdate','loadedmetadata','play','pause','ended'].forEach(function(ev){ A[k].addEventListener(ev, function(){ if(k===lang) sync(); }); }); });
+  function setLang(l){ A[lang].pause(); lang=l; document.body.classList.toggle('en', l==='en'); document.documentElement.lang = l==='en'?'en':'zh-Hant'; document.getElementById('bzh').setAttribute('aria-pressed', l==='zh'); document.getElementById('ben').setAttribute('aria-pressed', l==='en'); sync(); }
+  document.getElementById('bzh').onclick=function(){ setLang('zh'); };
+  document.getElementById('ben').onclick=function(){ setLang('en'); };
+  document.getElementById('play').onclick=function(){ var x=a(); if(x.paused) x.play(); else x.pause(); };
+  document.getElementById('prog').onclick=function(e){ var x=a(); if(!x.duration) return; var r=this.getBoundingClientRect(); x.currentTime=(e.clientX-r.left)/r.width*x.duration; };
+  setLang(lang);
+})();
+</script>
+</body>
+</html>
